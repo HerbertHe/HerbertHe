@@ -4,6 +4,8 @@ I build AI products and solve practical problems across the stack, from how user
 
 **[Résumé](https://resume.ibert.me) · [Email](mailto:hi@ibert.me)** · [Blog](https://ibert.me) · [Ideas](https://idea.ibert.me)
 
+![B.Sc. in Applied Physics, North University of China. AI helps me explore and test faster, and years of R&D experience help me frame and validate problems. Together, they take products from user needs to reliable delivery. Toolkit: TypeScript, JavaScript, Python, Go, Rust, C, and C++.](./assets/background.svg)
+
 ## Engineering case studies
 
 ### [canvas-editor](https://github.com/HerbertHe/canvas-editor) · A complete engine for rich-text editing on the web
@@ -52,10 +54,6 @@ Upstream playlist URLs and program guides change over time. The scheduled build 
 </picture>
 
 [View commits](https://github.com/search?q=author%3AHerbertHe&type=commits) · [Full contribution history](https://github.com/HerbertHe#year-list-container)
-
-## Background
-
-![B.Sc. in Applied Physics, North University of China. AI helps me explore and test faster, and years of R&D experience help me frame and validate problems. Together, they take products from user needs to reliable delivery. Toolkit: TypeScript, JavaScript, Python, Go, Rust, C, and C++.](./assets/background.svg)
 
 ## Contact
 

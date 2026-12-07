@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="165" viewBox="0 0 960 165" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">Hello in Kazakh</title>
+  <desc id="desc">Kazakh Cyrillic сәлем converts to Hapin sxalyem, which converts to Kazakh Arabic سالەم. The word means hello.</desc>
+  <style>
+    .hapin-signal, .hapin-focus { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .hapin-signal { animation: hapin-travel 5s ease-out infinite; }
+      .hapin-signal-out { animation-delay: .95s; }
+      .hapin-focus { animation: hapin-map 5s ease-out infinite; }
+    }
+    @keyframes hapin-travel {
+      0% { opacity: 0; transform: translateX(0); }
+      6% { opacity: 1; }
+      18% { opacity: .9; }
+      20%, 100% { opacity: 0; transform: translateX(42px); }
+    }
+    @keyframes hapin-map {
+      0%, 13%, 35%, 100% { opacity: 0; }
+      21% { opacity: .95; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="959" height="164" rx="16" fill="#161023" stroke="#604783"/>
+  <rect x="321" y="16" width="318" height="99" rx="12" fill="#2b213c" stroke="#8aa947"/>
+  <rect class="hapin-focus" x="321" y="16" width="318" height="99" rx="12" fill="none" stroke="#d7ff83" stroke-width="2.5"/>
+  <g font-size="16" text-anchor="middle" letter-spacing="1">
+    <text x="159" y="47" fill="#c8acfb">KAZAKH CYRILLIC</text>
+    <text x="480" y="43" fill="#d7ff83">HAPIN</text>
+    <text x="799" y="47" fill="#c8acfb">KAZAKH ARABIC</text>
+  </g>
+  <g font-size="46" font-weight="700" text-anchor="middle" fill="#f5edff">
+    <text x="159" y="94">сәлем</text>
+    <text x="480" y="90" fill="#d7ff83" font-family="ui-monospace, Consolas, monospace">sxalyem</text>
+    <text x="799" y="96" direction="rtl" unicode-bidi="embed" font-family="Arial, sans-serif" font-size="52">سالەم</text>
+  </g>
+  <path d="M261 72H303m-8-7 8 7-8 7M657 72H699m-8-7 8 7-8 7" fill="none" stroke="#ad86e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#d7ff83" aria-hidden="true">
+    <circle class="hapin-signal" cx="261" cy="72" r="4"/>
+    <circle class="hapin-signal hapin-signal-out" cx="657" cy="72" r="4"/>
+  </g>
+  <text x="480" y="142" text-anchor="middle" fill="#d7c6ee" font-size="20">“Hello” in Kazakh</text>
+</svg>

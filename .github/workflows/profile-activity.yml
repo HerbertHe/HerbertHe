@@ -1,0 +1,32 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render contribution heatmap
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/render_activity.py "$PROFILE_OWNER"
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/github-snake.svg?color_snake=%23d7ff83&color_dots=%23432f61,%236b4b95,%238e64c0,%23ad86e4,%23d8bfff
+      - name: Publish updated activity graphics
+        run: |
+          git add -- assets/github-activity.svg assets/github-snake.svg
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git commit -m "Refresh profile contribution graphics"
+          git push

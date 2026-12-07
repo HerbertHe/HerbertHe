@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="511" viewBox="0 0 960 511" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">Start a company with a single sentence</title>
+  <desc id="desc">Solid purple arrows run from Admin to Leader to Workers to show delegation. Dashed teal arrows run from Workers to Leader with review evidence and from Leader to Admin with a release proposal. The example task card progresses from assigned to in review to approved on the board.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#14101f"/><stop offset=".68" stop-color="#1e142e"/><stop offset="1" stop-color="#172323"/></linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" fill="none" stroke="#b494db" stroke-opacity=".13"/></pattern>
+    <marker id="dispatch-arrow" markerWidth="7" markerHeight="7" refX="5.75" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="none" stroke="#c0a0eb" stroke-width="1.2"/></marker>
+    <marker id="report-arrow" markerWidth="7" markerHeight="7" refX="5.75" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="none" stroke="#80e6da" stroke-width="1.2"/></marker>
+  </defs>
+  <style>
+    .signal { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: packet 9s linear infinite; }
+      .worker-assign { animation-delay: .85s; }
+      .worker-report { animation-delay: 2.5s; }
+      .lead-report { animation-delay: 3.5s; }
+      .board-update { animation-delay: 3.3s; }
+      .task-card { animation: board-progress 9s ease-in-out infinite; }
+    }
+    @keyframes packet {
+      0% { opacity: 0; stroke-dashoffset: 20; }
+      3%, 10% { opacity: 1; }
+      15%, 100% { opacity: 0; stroke-dashoffset: -100; }
+    }
+    @keyframes board-progress {
+      0%, 33% { transform: translateY(0); opacity: 1; }
+      41%, 55% { transform: translateY(83px); opacity: 1; }
+      64%, 92% { transform: translateY(166px); opacity: 1; }
+      96% { transform: translateY(166px); opacity: 0; }
+      97% { transform: translateY(0); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="959" height="510" rx="18" fill="url(#surface)" stroke="#705091"/>
+  <text x="30" y="57" fill="#f4eaff" font-size="42" font-weight="780" letter-spacing="-1.4">Start a company with a single sentence.</text>
+  <text x="32" y="89" fill="#d7ff83" font-size="20" font-weight="560">Give agents a goal. Let them work like engineers.</text>
+  <path d="M31 112H929" stroke="#a584c5" stroke-opacity=".6"/>
+  <rect x="30" y="131" width="548" height="349" rx="12" fill="url(#grid)" stroke="#5b436f"/>
+  <rect x="596" y="131" width="333" height="349" rx="12" fill="#1a1727" stroke="#64694f"/>
+  <text x="50" y="161" fill="#e2cdf5" font-size="19" font-weight="710">Team hierarchy</text>
+  <path d="M284 155h22" fill="none" stroke="#c0a0eb" stroke-width="2" marker-end="url(#dispatch-arrow)"/>
+  <text x="314" y="161" fill="#ead8ff" font-size="15">Assign tasks</text>
+  <path d="M417 155h22" fill="none" stroke="#80e6da" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#report-arrow)"/>
+  <text x="447" y="161" fill="#a2efe6" font-size="15">Report back</text>
+
+  <g fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M252 235V273" stroke="#c0a0eb" marker-end="url(#dispatch-arrow)"/>
+    <path d="M340 273V235" stroke="#80e6da" stroke-dasharray="4 5" marker-end="url(#report-arrow)"/>
+    <path d="M218 329v17H105v43" stroke="#c0a0eb" marker-end="url(#dispatch-arrow)"/>
+    <path d="M374 329v17H497v43" stroke="#c0a0eb" marker-end="url(#dispatch-arrow)"/>
+    <path d="M198 389v-22h71v-38" stroke="#80e6da" stroke-dasharray="4 5" marker-end="url(#report-arrow)"/>
+    <path d="M408 389v-22h-77v-38" stroke="#80e6da" stroke-dasharray="4 5" marker-end="url(#report-arrow)"/>
+    <path d="M432 301H595" stroke="#d7ff83" stroke-dasharray="4 5" marker-end="url(#dispatch-arrow)"/>
+  </g>
+  <g fill="none" stroke-width="3" stroke-dasharray="18 82" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path class="signal admin-assign" pathLength="100" d="M252 235V273" stroke="#e4ccff"/>
+    <path class="signal lead-report" pathLength="100" d="M340 273V235" stroke="#8efcef"/>
+    <path class="signal worker-assign" pathLength="100" d="M218 329v17H105v43" stroke="#e4ccff"/>
+    <path class="signal worker-assign" pathLength="100" d="M374 329v17H497v43" stroke="#e4ccff"/>
+    <path class="signal worker-report" pathLength="100" d="M198 389v-22h71v-38" stroke="#8efcef"/>
+    <path class="signal worker-report" pathLength="100" d="M408 389v-22h-77v-38" stroke="#8efcef"/>
+    <path class="signal board-update" pathLength="100" d="M432 301H595" stroke="#d7ff83"/>
+  </g>
+
+  <g text-anchor="middle">
+    <rect x="160" y="178" width="272" height="57" rx="10" fill="#303b28" stroke="#a1c369"/>
+    <text x="296" y="202" fill="#efffda" font-size="23" font-weight="740">Admin</text>
+    <text x="296" y="222" fill="#e1edc9" font-size="15">Owns the goal and approves releases</text>
+
+    <rect x="160" y="273" width="272" height="56" rx="10" fill="#30213f" stroke="#a887c7"/>
+    <text x="296" y="297" fill="#f3e8ff" font-size="22" font-weight="690">Leader</text>
+    <text x="296" y="317" fill="#e0cdf2" font-size="15">Delegates, reviews, and integrates</text>
+
+    <g fill="#251b36" stroke="#806499">
+      <rect x="61" y="389" width="186" height="51" rx="9"/>
+      <rect x="345" y="389" width="186" height="51" rx="9"/>
+    </g>
+    <g fill="#f1e3ff" font-size="19" font-weight="680">
+      <text x="154" y="412">Worker A</text><text x="438" y="412">Worker B</text>
+    </g>
+    <g fill="#cdbce1" font-size="14">
+      <text x="154" y="431">Implements and tests</text><text x="438" y="431">Implements and tests</text>
+    </g>
+  </g>
+  <g font-size="14">
+    <text x="243" y="258" text-anchor="end" fill="#e1caf7">Work item</text>
+    <text x="350" y="258" fill="#a2efe6">Release proposal</text>
+    <text x="296" y="385" text-anchor="middle" fill="#a2efe6">Review evidence</text>
+  </g>
+  <text x="296" y="463" text-anchor="middle" fill="#c7b4de" font-size="15">Separate Git worktrees for each task</text>
+
+  <text x="614" y="161" fill="#e8f6d2" font-size="19" font-weight="710">Task board</text>
+  <text x="915" y="161" text-anchor="end" fill="#c5b8d6" font-size="14">Example lifecycle</text>
+  <g transform="translate(609 193)">
+    <rect width="306" height="68" rx="9" fill="#231b32" stroke="#4f405f"/>
+    <text x="14" y="28" fill="#f0e5fc" font-size="19" font-weight="690">Assigned</text>
+    <text x="14" y="51" fill="#ccbcdf" font-size="14">Owner · base revision</text>
+  </g>
+  <g transform="translate(609 276)">
+    <rect width="306" height="68" rx="9" fill="#231b32" stroke="#4f405f"/>
+    <text x="14" y="28" fill="#f0e5fc" font-size="19" font-weight="690">In review</text>
+    <text x="14" y="51" fill="#ccbcdf" font-size="14">Commit · tests · artifacts</text>
+  </g>
+  <g transform="translate(609 359)">
+    <rect width="306" height="68" rx="9" fill="#231b32" stroke="#4f405f"/>
+    <text x="14" y="28" fill="#f0e5fc" font-size="19" font-weight="690">Approved</text>
+    <text x="14" y="51" fill="#ccbcdf" font-size="14">Decision · merge commit</text>
+  </g>
+  <g class="task-card" aria-hidden="true">
+    <rect x="783" y="205" width="120" height="29" rx="7" fill="#38462b" stroke="#b2d17e"/>
+    <circle cx="796" cy="219.5" r="3" fill="#d7ff83"/>
+    <text x="806" y="225" fill="#edffd3" font-size="14" font-weight="680">Feature task</text>
+  </g>
+</svg>

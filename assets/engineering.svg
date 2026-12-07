@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Herbert He — AI Product R&amp;D Engineer</title>
+  <desc id="desc">A waveform becomes a hardware signal, passes through software, and ends in a product interface.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#100d1b"/><stop offset=".7" stop-color="#1d1330"/><stop offset="1" stop-color="#1c2424"/></linearGradient>
+    <linearGradient id="signal"><stop stop-color="#a478ec"/><stop offset=".65" stop-color="#c8a4ff"/><stop offset="1" stop-color="#d7ff83"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#9277b6" stroke-opacity=".16" fill="none"/></pattern>
+    <radialGradient id="spot"><stop stop-color="#a97aff" stop-opacity=".28"/><stop offset="1" stop-color="#792dda" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="318" rx="18"/></clipPath>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <path id="wire" d="M47 226C70 226 71 193 89 193S107 259 127 259 144 226 164 226H289L312 204H424L445 226H533L553 246H645L665 226H758L786 239H805L823 218L839 230L862 203H908"/>
+  </defs>
+  <style>
+    .packet { stroke-dasharray: 18 950; animation: travel 6s linear infinite; }
+    @keyframes travel { to { stroke-dashoffset: -968; } }
+    @media (prefers-reduced-motion: reduce) { .packet { display: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="320" fill="url(#bg)"/>
+    <rect y="145" width="960" height="175" fill="url(#grid)"/>
+    <ellipse cx="675" cy="145" rx="290" ry="174" fill="url(#spot)"/>
+    <path d="M40 145H920M40 278H920" fill="none" stroke="#9e81c8" stroke-opacity=".38"/>
+    <g font-family="system-ui, sans-serif">
+      <text x="39" y="89" font-size="68" font-weight="780" letter-spacing="-3.4" fill="#f7f1ff">Herbert He</text>
+      <text x="44" y="124" font-size="25" font-weight="600" fill="#d9c1fe">AI Product R&amp;D Engineer</text>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#ddf6b0">
+      <circle cx="785" cy="66" r="3" fill="#d7ff83" filter="url(#glow)"/>
+      <text x="907" y="72" text-anchor="end">@HerbertHe</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M46 190V260M46 226H222M66 259H222" stroke="#7c609e" stroke-opacity=".6"/>
+      <path d="M235 183V266M476 183V266M716 183V266" stroke="#8767ae" stroke-opacity=".42" stroke-dasharray="2 6"/>
+      <use href="#wire" stroke="#a977ed" stroke-width="9" stroke-opacity=".20"/>
+      <use href="#wire" stroke="url(#signal)" stroke-width="2.2"/>
+      <g stroke="#b48ee9" stroke-width="1.6">
+        <rect x="337" y="183" width="64" height="64" rx="7" fill="#221634"/>
+        <rect x="347" y="193" width="44" height="44" rx="4" fill="#2b1b43"/>
+        <path d="M348 173V183m14-10v10m14-10v10m14-10v10m-42 64v10m14-10v10m14-10v10m14-10v10m-63-62h10m-10 13h10m-10 13h10m-10 13h10m64-39h10m-10 13h10m-10 13h10m-10 13h10"/>
+      </g>
+      <path d="M576 197l-12 12 12 12m45-24 12 12-12 12m-14-30-15 37" stroke="#e4d0ff" stroke-width="2.5"/>
+      <rect x="769" y="180" width="133" height="81" rx="9" stroke="#d7ff83" stroke-width="1.6"/>
+      <path d="M769 193H902m-123-6h2m5 0h2m5 0h2" stroke="#b6d789" stroke-width="1.5"/>
+      <use class="packet" href="#wire" stroke="#e5ffc2" stroke-width="3" filter="url(#glow)"/>
+      <circle cx="369" cy="215" r="5" fill="#d7ff83" filter="url(#glow)"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="600" fill="#e4d1ff">
+      <text x="48" y="302">PHYSICS</text><text x="260" y="302">HARDWARE</text><text x="502" y="302">SOFTWARE</text><text x="742" y="302" fill="#d7ff83">PRODUCT</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="319" rx="19" fill="none" stroke="#705391"/>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="485" viewBox="0 0 960 485" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
+  <title id="title">canvas-editor p50 handler latency</title>
+  <desc id="desc">Paired bars normalize each workload to its own baseline. Times before and after optimization in milliseconds: 100 paragraphs, typing 339.6 to 6.3 and Backspace 357.1 to 7.5; 1,000 paragraphs, typing 5,296 to 34.8 and Backspace 5,349.9 to 32.1; one long paragraph, typing 471.1 to 189.8; large table, typing 42.4 to 20.0.</desc>
+  <defs><linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#130f20"/><stop offset="1" stop-color="#1c132b"/></linearGradient></defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      rect[x="260"][fill="#a88be3"], rect[x="260"][fill="#d7ff83"] {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: grow .75s ease-out both;
+      }
+      rect[x="260"][fill="#d7ff83"] { animation-delay: .3s; }
+    }
+    @keyframes grow {
+      0% { transform: scaleX(.1); }
+      100% { transform: scaleX(1); }
+    }
+  </style>
+  <rect x=".5" y=".5" width="959" height="484" rx="18" fill="url(#surface)" stroke="#694a94"/>
+  <text x="29" y="45" fill="#f4e9ff" font-size="29" font-weight="760" letter-spacing="-.4">Editing latency · handler p50</text>
+  <text x="29" y="77" fill="#c6b5dc" font-size="17">Each workload uses its own baseline as 100%.</text>
+  <rect x="609" y="64" width="15" height="12" rx="2" fill="#a88be3"/>
+  <text x="635" y="76" fill="#e0cef5" font-size="17">Baseline</text>
+  <rect x="735" y="64" width="15" height="12" rx="2" fill="#d7ff83"/>
+  <text x="761" y="76" fill="#e5f9c0" font-size="17">Optimized</text>
+  <g transform="translate(0 105)">
+    <path d="M28 51H932" stroke="#362748"/>
+    <text x="30" y="17" fill="#f2e9ff" font-size="21" font-weight="670">100 paragraphs</text>
+    <text x="30" y="39" fill="#bcaad5" font-size="16">Typing</text>
+    <rect x="260" y="4" width="365" height="13" rx="3" fill="#a88be3"/>
+    <rect x="260" y="28" width="365" height="13" rx="3" fill="#302442"/>
+    <rect x="260" y="28" width="6.77" height="13" rx="2" fill="#d7ff83"/>
+    <g text-anchor="end" font-size="18" font-variant-numeric="tabular-nums">
+      <text x="759" y="16" fill="#e0cef5">339.6 ms</text>
+      <text x="759" y="40" fill="#d7ff83">6.3 ms</text>
+      <text x="930" y="29" fill="#f3eaff" font-size="23" font-weight="720">−98.1%</text>
+    </g>
+  </g>
+  <g transform="translate(0 161)">
+    <path d="M28 51H932" stroke="#362748"/>
+    <text x="30" y="17" fill="#f2e9ff" font-size="21" font-weight="670">100 paragraphs</text>
+    <text x="30" y="39" fill="#bcaad5" font-size="16">Backspace</text>
+    <rect x="260" y="4" width="365" height="13" rx="3" fill="#a88be3"/>
+    <rect x="260" y="28" width="365" height="13" rx="3" fill="#302442"/>
+    <rect x="260" y="28" width="7.67" height="13" rx="2" fill="#d7ff83"/>
+    <g text-anchor="end" font-size="18" font-variant-numeric="tabular-nums">
+      <text x="759" y="16" fill="#e0cef5">357.1 ms</text>
+      <text x="759" y="40" fill="#d7ff83">7.5 ms</text>
+      <text x="930" y="29" fill="#f3eaff" font-size="23" font-weight="720">−97.9%</text>
+    </g>
+  </g>
+  <g transform="translate(0 217)">
+    <path d="M28 51H932" stroke="#362748"/>
+    <text x="30" y="17" fill="#f2e9ff" font-size="21" font-weight="670">1,000 paragraphs</text>
+    <text x="30" y="39" fill="#bcaad5" font-size="16">Typing</text>
+    <rect x="260" y="4" width="365" height="13" rx="3" fill="#a88be3"/>
+    <rect x="260" y="28" width="365" height="13" rx="3" fill="#302442"/>
+    <rect x="260" y="28" width="2.40" height="13" rx="2" fill="#d7ff83"/>
+    <g text-anchor="end" font-size="18" font-variant-numeric="tabular-nums">
+      <text x="759" y="16" fill="#e0cef5">5,296.0 ms</text>
+      <text x="759" y="40" fill="#d7ff83">34.8 ms</text>
+      <text x="930" y="29" fill="#f3eaff" font-size="23" font-weight="720">−99.3%</text>
+    </g>
+  </g>
+  <g transform="translate(0 273)">
+    <path d="M28 51H932" stroke="#362748"/>
+    <text x="30" y="17" fill="#f2e9ff" font-size="21" font-weight="670">1,000 paragraphs</text>
+    <text x="30" y="39" fill="#bcaad5" font-size="16">Backspace</text>
+    <rect x="260" y="4" width="365" height="13" rx="3" fill="#a88be3"/>
+    <rect x="260" y="28" width="365" height="13" rx="3" fill="#302442"/>
+    <rect x="260" y="28" width="2.19" height="13" rx="2" fill="#d7ff83"/>
+    <g text-anchor="end" font-size="18" font-variant-numeric="tabular-nums">
+      <text x="759" y="16" fill="#e0cef5">5,349.9 ms</text>
+      <text x="759" y="40" fill="#d7ff83">32.1 ms</text>
+      <text x="930" y="29" fill="#f3eaff" font-size="23" font-weight="720">−99.4%</text>
+    </g>
+  </g>
+  <g transform="translate(0 329)">
+    <path d="M28 51H932" stroke="#362748"/>
+    <text x="30" y="17" fill="#f2e9ff" font-size="21" font-weight="670">One long paragraph</text>
+    <text x="30" y="39" fill="#bcaad5" font-size="16">Typing</text>
+    <rect x="260" y="4" width="365" height="13" rx="3" fill="#a88be3"/>
+    <rect x="260" y="28" width="365" height="13" rx="3" fill="#302442"/>
+    <rect x="260" y="28" width="147.05" height="13" rx="2" fill="#d7ff83"/>
+    <g text-anchor="end" font-size="18" font-variant-numeric="tabular-nums">
+      <text x="759" y="16" fill="#e0cef5">471.1 ms</text>
+      <text x="759" y="40" fill="#d7ff83">189.8 ms</text>
+      <text x="930" y="29" fill="#f3eaff" font-size="23" font-weight="720">−59.7%</text>
+    </g>
+  </g>
+  <g transform="translate(0 385)">
+    <path d="M28 51H932" stroke="#362748"/>
+    <text x="30" y="17" fill="#f2e9ff" font-size="21" font-weight="670">Large table</text>
+    <text x="30" y="39" fill="#bcaad5" font-size="16">Typing</text>
+    <rect x="260" y="4" width="365" height="13" rx="3" fill="#a88be3"/>
+    <rect x="260" y="28" width="365" height="13" rx="3" fill="#302442"/>
+    <rect x="260" y="28" width="172.17" height="13" rx="2" fill="#d7ff83"/>
+    <g text-anchor="end" font-size="18" font-variant-numeric="tabular-nums">
+      <text x="759" y="16" fill="#e0cef5">42.4 ms</text>
+      <text x="759" y="40" fill="#d7ff83">20.0 ms</text>
+      <text x="930" y="29" fill="#f3eaff" font-size="23" font-weight="720">−52.8%</text>
+    </g>
+  </g>
+  <text x="29" y="465" fill="#c6b5dc" font-size="16">Historical benchmark · opt-in synchronous layout</text>
+</svg>

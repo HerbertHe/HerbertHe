@@ -1,43 +1,64 @@
-### Hi there 👋
+![Herbert He (@HerbertHe), AI Product R&D Engineer — Physics, Hardware, Software, and Product](./assets/engineering.svg)
 
-[Resume](https://resume.ibert.me) | [Idea](https://idea.ibert.me) | [Sponsor](https://sponsor.ibert.me) | [Blog](https://ibert.me)
+I build AI products and solve practical problems across the stack, from how users enter and edit text to how agents execute, hand off, and ship work.
 
-[![RSS](https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=rss&logoColor=white)](https://ibert.me/feed.xml)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/uPGhwZyApZ)
+**[Résumé](https://resume.ibert.me) · [Email](mailto:hi@ibert.me)** · [Blog](https://ibert.me) · [Ideas](https://idea.ibert.me)
 
-![profile](./profile-3d-contrib/profile-green-animate.svg)
+## Engineering case studies
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![RN](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Svelte](https://img.shields.io/badge/Svelte-4A4A55?style=for-the-badge&logo=svelte&logoColor=FF3E00)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### [canvas-editor](https://github.com/HerbertHe/canvas-editor) · A complete engine for rich-text editing on the web
 
-#### ⚠️ WIP Projects:
+I'm building canvas-editor to solve web rich-text editing end to end, from multilingual text layout and precise editing to responsive performance in large documents.
 
-1. Adaption for Home Assistant
+When someone edits a line that mixes left-to-right and right-to-left text, the caret has to follow the visual order while deletion acts on the underlying text. I use HarfBuzz and its glyph clusters to connect those behaviors. Explicit font registration and coverage reports help trace missing characters to the font used for layout.
 
-> for using in China Mainland
+In large documents, one edit could trigger layout work far beyond the changed text. I made the optimized layout bound reflow and reuse position and query data for unchanged lines. Typing and Backspace benefited most in documents with many paragraphs. A single long paragraph still took about 190 ms at the median handler in the published run, which gives me a concrete place to focus further work.
 
-  - [hass-supervised-installer-cn](https://github.com/HerbertHe/hass-supervised-installer-cn) 👌
-  - [hass-supervisor-cn](https://github.com/HerbertHe/hass-supervisor-cn) ⚠️
-  - [hass-version-cn](https://github.com/HerbertHe/hass-version-cn) ⚠️
+![Paired bars comparing six p50 editing benchmarks. Each pair is scaled to its own baseline, with actual times shown in milliseconds.](./assets/canvas-flow.svg)
 
-#### More
+[Benchmark setup and limits](https://github.com/HerbertHe/canvas-editor#benchmark) · [Rendering design](https://github.com/HerbertHe/canvas-editor#differences-from-upstream)
 
-- Graduated from the North University of China, Bachelor of Science in Applied Physics.
-- AI Production Development Engineer
-- Frontend developer, Gopher, Rustacean
-- Contact me:
-  - hi@ibert.me
-  - Herbert.He0229@foxmail.com
-  - Herbert.He0229@gmail.com
+### [Hapin](https://github.com/ha-pin) · Kazakh input on a standard keyboard
+
+Hapin makes it practical to type Kazakh on a standard US keyboard. Pinyin-inspired spellings make familiar keys useful across writing systems, but a sequence can admit more than one reading or lose distinctions in the source spelling.
+
+The Rime scheme puts the rules under the user's fingers. The TypeScript toolkit parses letter units before rendering them in the target script, so an app can show the preferred result, inspect alternatives, or reject an ambiguous conversion in strict mode. It preserves whitespace and unknown characters, and keeps legacy segmentation available for existing integrations.
+
+![Hello in Kazakh. Cyrillic сәлем converts to Hapin sxalyem, which converts to Arabic-script Kazakh سالەم.](./assets/hapin-flow.svg)
+
+[Try the Rime input scheme](https://github.com/ha-pin/hapin-arabic) · [Conversion API and examples](https://github.com/ha-pin/hapin-utils#new-api)
+
+### [open-agent-team](https://github.com/HerbertHe/open-agent-team) · An engineering team built from agents
+
+![Start a company with a single sentence. Tasks move down from Admin to Leader to Workers. Test evidence and release proposals move back up. An example task board shows the handoff from assignment to review and approval.](./assets/agent-flow.svg)
+
+I designed Open Agent Team around how an engineering team hands work off. The Admin owns the goal and release decision. A Leader breaks the goal into independent tasks, assigns them, and reviews the results. Workers implement and test in separate Git worktrees based on a pinned revision.
+
+A Worker reports back with the commit, changed files, test evidence, and artifact path. The Leader reviews that handoff and sends a release proposal to the Admin. Those records, along with the final approval and merge commit, make it possible to follow a task in OAT Desktop from assignment through delivery. The coordinator serializes the final Git update and refuses to overwrite a branch that has moved.
+
+[Git review and release workflow](https://github.com/HerbertHe/open-agent-team#git-reviewed-collaboration)
+
+### [iptv-sources](https://github.com/HerbertHe/iptv-sources) · From upstream feeds to a self-updating service
+
+Upstream playlist URLs and program guides change over time. The scheduled build regenerates M3U playlists from multiple feeds and publishes them to GitHub Pages. The same project can be self-hosted with Docker or Node.js, where operators can configure fallback URLs and enable a separate stream checker.
+
+[Browse the playlists](https://m3u.ibert.me/) · [Scheduled build and deploy](https://github.com/HerbertHe/iptv-sources/blob/main/.github/workflows/schedule.yml)
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-activity.svg">
+  <img src="./assets/github-snake.svg" alt="Animated snake collecting the squares from Herbert He's GitHub contribution calendar.">
+</picture>
+
+[View commits](https://github.com/search?q=author%3AHerbertHe&type=commits) · [Full contribution history](https://github.com/HerbertHe#year-list-container)
+
+## Background
+
+![B.Sc. in Applied Physics, North University of China. AI helps me explore and test faster, and years of R&D experience help me frame and validate problems. Together, they take products from user needs to reliable delivery. Toolkit: TypeScript, JavaScript, Python, Go, Rust, C, and C++.](./assets/background.svg)
+
+## Contact
+
+[hi@ibert.me](mailto:hi@ibert.me) · [Herbert.He0229@foxmail.com](mailto:Herbert.He0229@foxmail.com) · [Herbert.He0229@gmail.com](mailto:Herbert.He0229@gmail.com)
+
+[Discord](https://discord.gg/uPGhwZyApZ) · [RSS](https://ibert.me/feed.xml) · [Sponsor](https://sponsor.ibert.me)
